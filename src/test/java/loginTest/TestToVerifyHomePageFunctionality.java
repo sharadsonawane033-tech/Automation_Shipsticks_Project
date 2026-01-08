@@ -44,7 +44,7 @@ public class TestToVerifyHomePageFunctionality extends BaseTest {
 		Thread.sleep(5000);
 		hp.ClickOnGetStartedButton();
 		Thread.sleep(3000);
-		System.out.println("Current URL: " + driver.getCurrentUrl());
+		//System.out.println("Current URL: " + driver.getCurrentUrl());
 
 		/*
 		 * LoginPage lp = new LoginPage(driver); lp.NavigateOnSignInAccountButton();

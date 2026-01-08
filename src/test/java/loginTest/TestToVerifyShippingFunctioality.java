@@ -30,9 +30,7 @@ public class TestToVerifyShippingFunctioality extends BaseTest {
 			throw e;
 
 		}
-
 	}
-
 	@Test(priority = 2)
 	public void CreateShipment() throws InterruptedException {
 
