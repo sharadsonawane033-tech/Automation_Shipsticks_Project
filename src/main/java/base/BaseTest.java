@@ -6,6 +6,7 @@ import java.util.Map;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 
 public class BaseTest {
@@ -39,7 +40,7 @@ public class BaseTest {
 	}
 
 	// TearDown
-	// @AfterClass
+	 @AfterClass
 	public void TearDown() {
 
 		if (driver != null) {

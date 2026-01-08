@@ -3,8 +3,7 @@
 <suite name="Suite">
   <test thread-count="1" name="Test">
     <classes>
-      <class name="loginTest.TestToVerifyHomePageFunctionality"/>
-      
+      <class name="loginTest.TestToVerifyHomePageFunctionality"/> 
       <class name="ordercompletTest.TestToVerifyTheOrderConfirmationPageFunctionality"/>
       <class name="loginTest.TestToVerifyShippingFunctioality"/>
       <class name="loginTest.TestToVerifyLoginPageFunctionality"/>
