@@ -9,6 +9,7 @@ import org.openqa.selenium.chrome.ChromeOptions;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 
+
 public class BaseTest {
 
 	public WebDriver driver;
@@ -30,11 +31,6 @@ public class BaseTest {
         prefs.put("autofill.credit_card_enabled", false);
 
         options.setExperimentalOption("prefs", prefs);
-
-        // ---------- Use fresh Chrome profile ----------
-       // options.addArguments("user-data-dir=/tmp/selenium-profile");
-		// WebDriverManager.chromedriver().browserVersion("143.0.7499.110").setup();
-		// WebDriverManager.chromedriver().setup();
 		driver = new ChromeDriver(options);
 		driver.manage().window().maximize();
 	}
